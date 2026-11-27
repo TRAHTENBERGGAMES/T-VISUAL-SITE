@@ -228,6 +228,55 @@
       .logo{width:38px;height:38px}
     }
   @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}} @media(max-width:420px){.hero-panel{padding:10px}.phone{padding:10px}.screen{padding:12px}.eq-bar{width:7px}.equalizer{gap:4px}.track{flex-wrap:wrap}}
+
+    /* Consistent page gutters; keep vertical spacing independent of .hero/.stats. */
+    .wrap,.nav{--gutter:clamp(24px,5vw,56px);width:100%;padding-inline:max(var(--gutter),env(safe-area-inset-left,0px)) max(var(--gutter),env(safe-area-inset-right,0px))}
+    .hero-grid{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)}
+    .hero-grid>*,.stats-grid>*,.showcase>*,.features>*,.demo-grid>*,.install-grid>*{min-width:0}
+    .lead{line-height:1.6}
+    .section-head p{margin-top:8px;line-height:1.55}
+    .shot p,.feature p,.install p,.install li{line-height:1.55}
+    .stat,.shot,.feature,.player,.socials,.install{padding:24px}
+    .btn{max-width:100%;text-align:center;white-space:normal}
+    @media(max-width:1000px){
+      .hero-grid{grid-template-columns:minmax(0,1fr)}
+      .hero-grid>div:first-child{text-align:center}
+      .lead{margin-inline:auto}
+      .hero-actions,.micro-list{justify-content:center}
+      .section-head{text-align:center}
+      .section-head p{margin-inline:auto}
+    }
+    @media(max-width:700px){
+      .wrap,.nav{--gutter:24px}
+      .hero{padding-block:36px 30px}
+      h1{font-size:clamp(32px,10.5vw,46px);line-height:1.04}
+      .lead{font-size:16px}
+      .badge{max-width:100%;line-height:1.4;justify-content:center}
+      .badge .dot{flex:0 0 10px}
+      .hero-actions{grid-template-columns:minmax(0,1fr);justify-content:stretch}
+      .stats-grid{text-align:center}
+      .stat,.shot,.feature,.player,.socials,.install{padding:20px}
+      footer .foot{text-align:center;justify-content:center}
+      .install .box{padding:16px}
+      .track,.social-links a,.control{overflow-wrap:anywhere}
+      .track{gap:10px;padding:12px}
+      .track>div{min-width:0}
+      .track>div:last-child{flex-wrap:wrap}
+      .control{gap:6px;flex-wrap:wrap}
+    }
+    @media(max-width:360px){
+      .wrap,.nav{--gutter:16px}
+      .stat,.shot,.feature,.player,.socials,.install{padding:16px}
+      .hero-panel,.phone{padding:8px}
+      .screen{padding:10px}
+      .visual-card{padding:10px}
+      .circle{width:min(184px,100%);aspect-ratio:1;height:auto}
+      .equalizer{gap:3px}
+      .eq-bar{min-width:0;flex:0 1 7px}
+      .mock.bars .mini-bars{gap:4px}
+      .mock.bars .mini-bars span{width:8px}
+    }
+
 </style>
 </head>
 <body>
