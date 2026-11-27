@@ -1,0 +1,21 @@
+{
+  "versionCode": 19,
+  "versionName": "2.2.2",
+  "sizeBytes": 439930,
+  "ageRating": "0+",
+  "sha256": "09d62a648a266cbbcbe66c2ac5ce8259869f407e50f050195e231f1b640d11fb",
+  "notes": {
+    "ru": [
+      "Обновили нижнюю панель. В ней теперь видны версия, размер APK и возрастная маркировка.",
+      "Добавили список «Что нового». Длинный список прокручивается внутри панели.",
+      "Обновления скачиваются прямо в T-Visual с GitHub Pages.",
+      "В контактах теперь есть ссылка на политику конфиденциальности TRAHTENBERG ID."
+    ],
+    "en": [
+      "The redesigned update panel displays the version, download size and age rating.",
+      "Added release notes with an independently scrollable list.",
+      "Updates now download directly inside T-Visual from GitHub Pages.",
+      "Added the TRAHTENBERG ID privacy policy to the contact section."
+    ]
+  }
+}
