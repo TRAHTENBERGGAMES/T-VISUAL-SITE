@@ -1,21 +1,21 @@
 {
-  "versionCode": 20,
-  "versionName": "2.2.3",
+  "versionCode": 21,
+  "versionName": "2.2.4",
   "sizeBytes": 439930,
   "ageRating": "0+",
-  "sha256": "8feb36f092ff8b2a717d55ab6f831b25e9ae970c2a6db552776465c71199dd24",
+  "sha256": "d0544cd081fa51ab1b8633d99ef42ac058f83d09fedf4036b4dec05cb8280802",
   "notes": {
     "ru": [
-      "«ДНК света» теперь тянется вдоль длинной стороны кадра.",
-      "Над предпросмотром снова переключатель между 9:16 и 16:9.",
-      "В отдельной панели доступны 16 фигур. Меняй размер, высоту, цвет, прозрачность и толщину контура.",
-      "Две надписи можно двигать и масштабировать отдельно. Одна внутри фигуры, другая под ней."
+      "Название песни появляется в центре, исполнитель — на 75% высоты кадра.",
+      "Обе надписи можно менять вручную. Кнопка «Из трека» возвращает автоматический текст.",
+      "Длинные названия подстраиваются под фигуру: она немного увеличивается, а текст переносится или уменьшается.",
+      "Добавили «Как пользоваться» с переходами к музыке, надписям, фигуре, эффектам и экспорту."
     ],
     "en": [
-      "Light DNA now spans the long side of the frame.",
-      "Switch between 9:16 and 16:9 above the preview.",
-      "Pick from 16 shapes in a dedicated panel and adjust their size, height, color, opacity, and outline.",
-      "Move and resize two captions independently, one inside the shape and one below."
+      "The song title appears in the center and the artist appears three quarters down the frame.",
+      "Both captions can be edited manually. Select From track to restore automatic text.",
+      "Long titles fit inside the shape by wrapping, resizing the text, and expanding the shape when needed.",
+      "A quick guide links straight to music, captions, shapes, effects, and export."
     ]
   }
 }
