@@ -1,21 +1,21 @@
 {
-  "versionCode": 19,
-  "versionName": "2.2.2",
+  "versionCode": 20,
+  "versionName": "2.2.3",
   "sizeBytes": 439930,
   "ageRating": "0+",
-  "sha256": "09d62a648a266cbbcbe66c2ac5ce8259869f407e50f050195e231f1b640d11fb",
+  "sha256": "8feb36f092ff8b2a717d55ab6f831b25e9ae970c2a6db552776465c71199dd24",
   "notes": {
     "ru": [
-      "Обновили нижнюю панель. В ней теперь видны версия, размер APK и возрастная маркировка.",
-      "Добавили список «Что нового». Длинный список прокручивается внутри панели.",
-      "Обновления скачиваются прямо в T-Visual с GitHub Pages.",
-      "В контактах теперь есть ссылка на политику конфиденциальности TRAHTENBERG ID."
+      "«ДНК света» теперь тянется вдоль длинной стороны кадра.",
+      "Над предпросмотром снова переключатель между 9:16 и 16:9.",
+      "В отдельной панели доступны 16 фигур. Меняй размер, высоту, цвет, прозрачность и толщину контура.",
+      "Две надписи можно двигать и масштабировать отдельно. Одна внутри фигуры, другая под ней."
     ],
     "en": [
-      "The redesigned update panel displays the version, download size and age rating.",
-      "Added release notes with an independently scrollable list.",
-      "Updates now download directly inside T-Visual from GitHub Pages.",
-      "Added the TRAHTENBERG ID privacy policy to the contact section."
+      "Light DNA now spans the long side of the frame.",
+      "Switch between 9:16 and 16:9 above the preview.",
+      "Pick from 16 shapes in a dedicated panel and adjust their size, height, color, opacity, and outline.",
+      "Move and resize two captions independently, one inside the shape and one below."
     ]
   }
 }
