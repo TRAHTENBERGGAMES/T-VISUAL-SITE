@@ -271,7 +271,47 @@
       .mock.bars .mini-bars span{width:8px}
     }
 
-</style>
+    #install,#showcase{scroll-margin-top:90px}
+    :focus-visible{outline:2px solid #cad5fc;outline-offset:4px}
+    .install-link{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+    .hero-panel:not(.in-view) :is(.bar,.eq-bar){animation-play-state:paused}
+    .clip{aspect-ratio:16/10;position:relative;background:#0c111b;border:1px solid var(--line);border-radius:19px;overflow:hidden}
+    .clip-start,.clip video{width:100%;height:100%;background:#0c111b}
+    .clip-start{display:block;position:relative;padding:0;border:0;cursor:pointer}
+    .clip-start:focus-visible{outline-offset:-4px}
+    .clip [hidden]{display:none}
+    .clip img,.clip video{object-fit:contain}
+    .clip img{width:100%;height:100%;display:block}
+    .clip-play{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#141c2be8;border:1px solid #9caad9;color:#f1f4ff}
+    .clip-start:hover .clip-play{background:#27324e}
+    .clip-error{position:absolute;inset:auto 0 0;padding:4px 10px;background:#131925;font-size:.78rem;pointer-events:none}
+    .install-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0;margin:0;gap:14px;list-style:none;counter-reset:install-step}
+    .install-steps li{counter-increment:install-step;min-width:0;border:1px solid var(--line);border-radius:20px;padding:13px;background:#171c27}
+    .install-steps h3{margin:15px 0 7px;font-size:16px;display:flex;gap:8px;align-items:baseline}
+    .install-steps h3::before{content:counter(install-step);color:var(--accent);font-variant-numeric:tabular-nums}
+    .install-steps p,.guide-caption,.install-check dd{font-size:.90rem;line-height:1.55;color:var(--muted);margin:0;overflow-wrap:anywhere}
+    .guide-screen{display:flex;justify-content:center;flex-direction:column;gap:10px;min-height:145px;margin:0;padding:12px 10px;border-radius:13px;border:1px solid #35425a;background:#0e1420}
+    .guide-top{font-weight:750;font-size:.85rem}
+    .guide-ui-button{align-self:flex-start;background:#b9c6ef;color:#111827;font-size:.77rem;font-weight:800;border-radius:8px;padding:8px 10px}
+    .guide-bottom,.guide-file small{display:block;color:var(--muted);font-size:.69rem}
+    .guide-file,.guide-setting{display:flex;align-items:center;gap:7px;padding:8px 5px;background:#1a2436;border-radius:8px;font-size:.72rem;overflow-wrap:anywhere}
+    .guide-setting{justify-content:space-between}
+    .guide-toggle{display:block;width:30px;height:17px;flex:0 0 30px;border-radius:30px;background:#aebbf2;padding:3px}
+    .guide-toggle::after{content:"";display:block;margin-left:auto;width:11px;height:11px;background:#202944;border-radius:50%}
+    .guide-dialog,.guide-choices{font-size:.75rem}
+    .guide-choices{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:8px;color:#d0dbff}
+    .guide-choices span:last-child{border-radius:8px;background:#273456;padding:2px 5px}
+    .guide-caption{margin:12px 0 0}
+    .install-check{margin:16px 0;padding:16px 18px;border:1px solid var(--line);border-radius:18px;background:#161c28}
+    .install-check h3,.install-check dl{margin:0}
+    .install-check dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px}
+    .install-check dt{font-weight:700;margin-bottom:4px}
+    .install-references,.install-actions{display:flex;flex-wrap:wrap;gap:12px 18px;margin-top:14px}
+    .install-references a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:900px){.install-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:540px){.install-check dl{grid-template-columns:1fr}}
+    @media(max-width:390px){.install-steps li{padding:9px}.guide-screen{min-height:140px}.install-steps{gap:8px}.install-steps h3{font-size:15px}}
+  </style>
 </head>
 <body>
   <div class="topbar">
