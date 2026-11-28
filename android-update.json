@@ -1,59 +1,49 @@
 {
-  "versionCode": 24,
-  "versionName": "2.3.2",
-  "sizeBytes": 460547,
+  "versionCode": 25,
+  "versionName": "3.3.0",
+  "sizeBytes": 456383,
   "ageRating": "0+",
-  "sha256": "e84ed451058f939eaa399d7770d769452f3f8aa09d85d03b053e090ae8310c21",
+  "sha256": "8fefbf6a2ee7c20279220227522ce2e2ef45c408f0b052e23f4044c2e5f9c63b",
   "notes": {
     "ru": [
-      "Добавили поиск названия и исполнителя трека в MusicBrainz. Выбранный результат можно подставить в кадр.",
-      "Перевели подсказки и названия всех 100 эффектов на 10 языков.",
-      "Сделали разделы настроек компактнее. Политику конфиденциальности можно найти в блоке «Контакты и документы»."
+      "Названия треков очищаются прямо на устройстве. При выборе файла приложение убирает расширение, номер дорожки и приписки сайтов.",
+      "В именах вида «Исполнитель - Название» приложение может заполнить обе подписи в кадре."
     ],
     "en": [
-      "Look up song titles and artists in MusicBrainz and apply the selected result to the video.",
-      "Help text and all 100 effect names are available in 10 languages.",
-      "Settings sections are more compact. Find the privacy policy under Contact and documents."
+      "Track names are cleaned on your device. The app removes file extensions, track numbers, and website tags when you select a file.",
+      "Filenames in the form “Artist - Title” can fill in both captions."
     ],
     "it": [
-      "Cerca titolo e artista in MusicBrainz e applica il risultato al video.",
-      "La guida e i nomi dei 100 effetti sono disponibili in 10 lingue.",
-      "Le impostazioni sono più compatte. L’informativa sulla privacy è in Contatti e documenti."
+      "I nomi dei brani vengono ripuliti sul dispositivo. L’app rimuove estensioni, numeri di traccia e riferimenti ai siti.",
+      "Un nome nel formato «Artista - Titolo» può compilare entrambe le scritte."
     ],
     "pl": [
-      "Wyszukaj tytuł i wykonawcę w MusicBrainz i dodaj wybrany wynik do filmu.",
-      "Instrukcja i nazwy 100 efektów są dostępne w 10 językach.",
-      "Sekcje ustawień są bardziej zwarte. Polityka prywatności jest w sekcji Kontakt i dokumenty."
+      "Nazwy utworów są oczyszczane na urządzeniu. Aplikacja usuwa rozszerzenia, numery ścieżek i dopiski stron.",
+      "Nazwa w formacie „Wykonawca - Tytuł” może uzupełnić oba napisy."
     ],
     "fr": [
-      "Recherche le titre et l’artiste dans MusicBrainz et ajoute le résultat choisi à la vidéo.",
-      "Le guide et les noms des 100 effets sont disponibles dans 10 langues.",
-      "Les réglages sont plus compacts. La politique de confidentialité figure dans Contact et documents."
+      "Les noms des morceaux sont nettoyés sur l’appareil. L’application retire les extensions, les numéros de piste et les mentions de sites.",
+      "Les noms au format « Artiste - Titre » peuvent remplir les deux textes."
     ],
     "zh": [
-      "在 MusicBrainz 中搜索歌名和艺人，并将所选结果添加到视频中。",
-      "使用指南和全部 100 个特效名称现有 10 种语言。",
-      "设置区域更紧凑。可在“联系方式和文件”中查看隐私政策。"
+      "歌曲名称会在设备上清理，自动去除文件扩展名、曲目编号和网站标记。",
+      "采用“艺人 - 歌名”格式的文件名可自动填入两条字幕。"
     ],
     "ko": [
-      "MusicBrainz에서 곡 제목과 아티스트를 찾아 선택한 결과를 영상에 추가하세요.",
-      "사용 안내와 효과 100개의 이름을 10개 언어로 제공합니다.",
-      "설정 항목이 더 간결해졌습니다. 개인정보 처리방침은 ‘연락처 및 문서’에서 확인하세요."
+      "곡 이름은 기기에서 정리됩니다. 파일을 선택하면 확장자, 트랙 번호, 사이트 표시를 제거합니다.",
+      "‘아티스트 - 제목’ 형식의 파일명으로 두 자막을 채울 수 있습니다."
     ],
     "ja": [
-      "MusicBrainz で曲名とアーティストを検索し、選んだ結果を動画に追加できます。",
-      "ガイドと100種類すべてのエフェクト名が10言語に対応しました。",
-      "設定項目をコンパクトにしました。プライバシーポリシーは「連絡先と文書」から確認できます。"
+      "曲名は端末上で整えます。ファイルを選ぶと拡張子、トラック番号、サイト名の追記が取り除かれます。",
+      "「アーティスト - 曲名」形式のファイル名から両方の字幕を設定できます。"
     ],
     "hi": [
-      "MusicBrainz में गाने का नाम और कलाकार खोजें और चुना हुआ नतीजा वीडियो में जोड़ें।",
-      "गाइड और सभी 100 इफ़ेक्ट के नाम 10 भाषाओं में उपलब्ध हैं।",
-      "सेटिंग के सेक्शन अब कम जगह लेते हैं। गोपनीयता नीति ‘संपर्क और दस्तावेज़’ में मिलेगी।"
+      "ट्रैक का नाम डिवाइस पर साफ़ किया जाता है। फ़ाइल चुनने पर ऐप एक्सटेंशन, ट्रैक नंबर और वेबसाइट टैग हटाता है।",
+      "‘कलाकार - गाने का नाम’ जैसे फ़ाइल नाम से दोनों कैप्शन भरे जा सकते हैं।"
     ],
     "pt": [
-      "Pesquisa o título e o artista no MusicBrainz e adiciona o resultado selecionado ao vídeo.",
-      "O guia e os nomes dos 100 efeitos estão disponíveis em 10 idiomas.",
-      "As definições estão mais compactas. A política de privacidade está em Contactos e documentos."
+      "Os nomes das faixas são limpos no dispositivo. A aplicação remove extensões, números de faixa e referências a sites.",
+      "Os nomes no formato «Artista - Título» podem preencher ambas as legendas."
     ]
   }
 }
