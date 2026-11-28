@@ -1,59 +1,49 @@
 {
-  "versionCode": 24,
-  "versionName": "2.3.2",
-  "sizeBytes": 460547,
+  "versionCode": 27,
+  "versionName": "2.4.0",
+  "sizeBytes": 456383,
   "ageRating": "0+",
-  "sha256": "e84ed451058f939eaa399d7770d769452f3f8aa09d85d03b053e090ae8310c21",
+  "sha256": "ba749766e8458bd82c9e26261922c4a369d6754886006c74f67a496c5f68536a",
   "notes": {
     "ru": [
-      "Добавили поиск названия и исполнителя трека в MusicBrainz. Выбранный результат можно подставить в кадр.",
-      "Перевели подсказки и названия всех 100 эффектов на 10 языков.",
-      "Сделали разделы настроек компактнее. Политику конфиденциальности можно найти в блоке «Контакты и документы»."
+      "Добавили 8 новых фигур для фона надписи. Всего доступно 24 фигуры.",
+      "Длинный текст переносится по строкам и при необходимости уменьшается с учётом обводки."
     ],
     "en": [
-      "Look up song titles and artists in MusicBrainz and apply the selected result to the video.",
-      "Help text and all 100 effect names are available in 10 languages.",
-      "Settings sections are more compact. Find the privacy policy under Contact and documents."
+      "Added 8 caption background shapes, bringing the total to 24.",
+      "Long captions wrap and shrink as needed, with padding for the outline."
     ],
     "it": [
-      "Cerca titolo e artista in MusicBrainz e applica il risultato al video.",
-      "La guida e i nomi dei 100 effetti sono disponibili in 10 lingue.",
-      "Le impostazioni sono più compatte. L’informativa sulla privacy è in Contatti e documenti."
+      "Aggiunte 8 forme per lo sfondo del testo, per un totale di 24.",
+      "Il testo lungo va a capo e si ridimensiona tenendo conto del contorno."
     ],
     "pl": [
-      "Wyszukaj tytuł i wykonawcę w MusicBrainz i dodaj wybrany wynik do filmu.",
-      "Instrukcja i nazwy 100 efektów są dostępne w 10 językach.",
-      "Sekcje ustawień są bardziej zwarte. Polityka prywatności jest w sekcji Kontakt i dokumenty."
+      "Dodano 8 kształtów tła napisów. Łącznie są 24.",
+      "Długie napisy zawijają się i w razie potrzeby zmniejszają, z uwzględnieniem obrysu."
     ],
     "fr": [
-      "Recherche le titre et l’artiste dans MusicBrainz et ajoute le résultat choisi à la vidéo.",
-      "Le guide et les noms des 100 effets sont disponibles dans 10 langues.",
-      "Les réglages sont plus compacts. La politique de confidentialité figure dans Contact et documents."
+      "Ajout de 8 formes d’arrière-plan pour les textes, soit 24 au total.",
+      "Les textes longs passent à la ligne et rétrécissent si nécessaire en tenant compte du contour."
     ],
     "zh": [
-      "在 MusicBrainz 中搜索歌名和艺人，并将所选结果添加到视频中。",
-      "使用指南和全部 100 个特效名称现有 10 种语言。",
-      "设置区域更紧凑。可在“联系方式和文件”中查看隐私政策。"
+      "新增 8 种文字背景形状，共有 24 种。",
+      "长文字可自动换行并按需缩小，同时为描边留出空间。"
     ],
     "ko": [
-      "MusicBrainz에서 곡 제목과 아티스트를 찾아 선택한 결과를 영상에 추가하세요.",
-      "사용 안내와 효과 100개의 이름을 10개 언어로 제공합니다.",
-      "설정 항목이 더 간결해졌습니다. 개인정보 처리방침은 ‘연락처 및 문서’에서 확인하세요."
+      "자막 배경 도형 8개를 추가해 총 24개가 되었습니다.",
+      "긴 자막은 줄바꿈되며, 필요하면 윤곽선 여백에 맞게 작아집니다."
     ],
     "ja": [
-      "MusicBrainz で曲名とアーティストを検索し、選んだ結果を動画に追加できます。",
-      "ガイドと100種類すべてのエフェクト名が10言語に対応しました。",
-      "設定項目をコンパクトにしました。プライバシーポリシーは「連絡先と文書」から確認できます。"
+      "テキスト背景に8種類の図形を追加し、合計24種類になりました。",
+      "長いテキストは折り返し、枠線の余白に合わせて必要に応じて縮小します。"
     ],
     "hi": [
-      "MusicBrainz में गाने का नाम और कलाकार खोजें और चुना हुआ नतीजा वीडियो में जोड़ें।",
-      "गाइड और सभी 100 इफ़ेक्ट के नाम 10 भाषाओं में उपलब्ध हैं।",
-      "सेटिंग के सेक्शन अब कम जगह लेते हैं। गोपनीयता नीति ‘संपर्क और दस्तावेज़’ में मिलेगी।"
+      "कैप्शन की पृष्ठभूमि के लिए 8 नए आकार जोड़े गए हैं। अब कुल 24 आकार हैं।",
+      "लंबे कैप्शन अगली पंक्ति में जाते हैं और आउटलाइन की जगह के हिसाब से छोटे हो सकते हैं।"
     ],
     "pt": [
-      "Pesquisa o título e o artista no MusicBrainz e adiciona o resultado selecionado ao vídeo.",
-      "O guia e os nomes dos 100 efeitos estão disponíveis em 10 idiomas.",
-      "As definições estão mais compactas. A política de privacidade está em Contactos e documentos."
+      "Foram adicionadas 8 formas de fundo para legendas. Há 24 no total.",
+      "As legendas longas passam à linha seguinte e diminuem se necessário, respeitando o contorno."
     ]
   }
 }
