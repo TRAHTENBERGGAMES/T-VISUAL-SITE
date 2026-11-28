@@ -1,17 +1,19 @@
 {
-  "versionCode": 22,
-  "versionName": "2.3.0",
-  "sizeBytes": 448261,
+  "versionCode": 23,
+  "versionName": "2.3.1",
+  "sizeBytes": 448191,
   "ageRating": "0+",
-  "sha256": "2ce456a19f4a43b6fe06df8c72c4efc390fe2644d6782d967849815edb66885d",
+  "sha256": "83250fed577f632ceda843577aab28c6cc8eb51eb84c53881232a89374619fa8",
   "notes": {
     "ru": [
-      "Теперь доступны 100 музыкальных визуализаций. Новые эффекты заполняют весь кадр.",
-      "История экспорта показывает, сколько роликов ты сохранил, и разбивает их по трекам."
+      "Счётчик в разделе «Эффекты» теперь показывает 100 эффектов.",
+      "Убрали историю визуализаций и уменьшили высоту предпросмотра на 10%.",
+      "Панель соцсетей теперь оформлена в цветах приложения."
     ],
     "en": [
-      "Choose from 100 music visualizations. New effects fill the frame.",
-      "Export history shows how many videos you saved and breaks them down by track."
+      "The Effects counter now shows all 100 effects.",
+      "Removed visualization history and reduced the preview height by 10%.",
+      "The social links panel now matches the app colors."
     ]
   }
 }
