@@ -1,49 +1,59 @@
 {
-  "versionCode": 27,
-  "versionName": "2.4.0",
-  "sizeBytes": 456383,
+  "versionCode": 28,
+  "versionName": "2.4.1",
+  "sizeBytes": 460479,
   "ageRating": "0+",
-  "sha256": "ba749766e8458bd82c9e26261922c4a369d6754886006c74f67a496c5f68536a",
+  "sha256": "9ce9374added228df617679938b64dc9b723b70c19093249cc5747e26bc78396",
   "notes": {
     "ru": [
-      "Добавили 8 новых фигур для фона надписи. Всего доступно 24 фигуры.",
-      "Длинный текст переносится по строкам и при необходимости уменьшается с учётом обводки."
+      "Анимация предпросмотра продолжается во время экспорта видео.",
+      "Интерактивное обучение с подсветкой элементов и досрочным завершением.",
+      "Текст масштабируется вместе с фигурой; улучшены названия настроек и эффектов."
     ],
     "en": [
-      "Added 8 caption background shapes, bringing the total to 24.",
-      "Long captions wrap and shrink as needed, with padding for the outline."
+      "The preview stays animated during video export.",
+      "Interactive tutorial with highlighted controls and an option to finish early.",
+      "Text scales with its shape; effect and setting names are clearer."
     ],
     "it": [
-      "Aggiunte 8 forme per lo sfondo del testo, per un totale di 24.",
-      "Il testo lungo va a capo e si ridimensiona tenendo conto del contorno."
+      "L’anteprima resta animata durante l’esportazione del video.",
+      "Guida interattiva con comandi evidenziati e possibilità di terminare in anticipo.",
+      "Il testo si ridimensiona con la forma; nomi di effetti e impostazioni più chiari."
     ],
     "pl": [
-      "Dodano 8 kształtów tła napisów. Łącznie są 24.",
-      "Długie napisy zawijają się i w razie potrzeby zmniejszają, z uwzględnieniem obrysu."
+      "Podgląd pozostaje animowany podczas eksportu wideo.",
+      "Interaktywny samouczek z podświetlonymi elementami i możliwością wcześniejszego zakończenia.",
+      "Tekst skaluje się wraz z kształtem; nazwy efektów i ustawień są czytelniejsze."
     ],
     "fr": [
-      "Ajout de 8 formes d’arrière-plan pour les textes, soit 24 au total.",
-      "Les textes longs passent à la ligne et rétrécissent si nécessaire en tenant compte du contour."
+      "L’aperçu reste animé pendant l’exportation de la vidéo.",
+      "Tutoriel interactif avec commandes mises en évidence et possibilité de quitter plus tôt.",
+      "Le texte évolue avec la forme ; les noms des effets et réglages sont plus clairs."
     ],
     "zh": [
-      "新增 8 种文字背景形状，共有 24 种。",
-      "长文字可自动换行并按需缩小，同时为描边留出空间。"
+      "导出视频时预览动画继续播放。",
+      "交互式教程会突出显示控件，并可提前结束。",
+      "文字随形状缩放，效果和设置的名称更清晰。"
     ],
     "ko": [
-      "자막 배경 도형 8개를 추가해 총 24개가 되었습니다.",
-      "긴 자막은 줄바꿈되며, 필요하면 윤곽선 여백에 맞게 작아집니다."
+      "동영상 내보내기 중에도 미리보기 애니메이션이 유지됩니다.",
+      "컨트롤을 강조하고 중간에 종료할 수 있는 대화형 사용 안내를 추가했습니다.",
+      "텍스트가 도형과 함께 조절되며 효과와 설정 이름이 더 명확해졌습니다."
     ],
     "ja": [
-      "テキスト背景に8種類の図形を追加し、合計24種類になりました。",
-      "長いテキストは折り返し、枠線の余白に合わせて必要に応じて縮小します。"
+      "動画の書き出し中もプレビューのアニメーションが続きます。",
+      "操作項目を強調表示し、途中で終了できる対話型チュートリアルを追加しました。",
+      "文字が図形とともに拡大縮小し、効果や設定の名前が分かりやすくなりました。"
     ],
     "hi": [
-      "कैप्शन की पृष्ठभूमि के लिए 8 नए आकार जोड़े गए हैं। अब कुल 24 आकार हैं।",
-      "लंबे कैप्शन अगली पंक्ति में जाते हैं और आउटलाइन की जगह के हिसाब से छोटे हो सकते हैं।"
+      "वीडियो एक्सपोर्ट के दौरान प्रीव्यू का एनिमेशन चलता रहता है।",
+      "कंट्रोल हाइलाइट करने और बीच में समाप्त करने की सुविधा वाला इंटरैक्टिव ट्यूटोरियल।",
+      "टेक्स्ट आकार के साथ स्केल होता है; इफ़ेक्ट और सेटिंग के नाम अधिक स्पष्ट हैं।"
     ],
     "pt": [
-      "Foram adicionadas 8 formas de fundo para legendas. Há 24 no total.",
-      "As legendas longas passam à linha seguinte e diminuem se necessário, respeitando o contorno."
+      "A pré-visualização continua animada durante a exportação do vídeo.",
+      "Tutorial interativo com controlos destacados e possibilidade de terminar mais cedo.",
+      "O texto acompanha a escala da forma; os nomes dos efeitos e das definições são mais claros."
     ]
   }
 }
