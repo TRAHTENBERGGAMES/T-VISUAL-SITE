@@ -1,59 +1,49 @@
 {
-  "versionCode": 28,
-  "versionName": "2.4.1",
+  "versionCode": 29,
+  "versionName": "2.4.2",
   "sizeBytes": 460479,
   "ageRating": "0+",
-  "sha256": "9ce9374added228df617679938b64dc9b723b70c19093249cc5747e26bc78396",
+  "sha256": "914fa3f22e3fc432f8dc7cbd85091e5e1dd60a629351b064714093aa9f6bc689",
   "notes": {
     "ru": [
-      "Анимация предпросмотра продолжается во время экспорта видео.",
-      "Интерактивное обучение с подсветкой элементов и досрочным завершением.",
-      "Текст масштабируется вместе с фигурой; улучшены названия настроек и эффектов."
+      "Исправлено движение визуальных эффектов в экспортируемом видео: эффекты снова реагируют на музыку.",
+      "Анимация предпросмотра во время экспорта сохранена."
     ],
     "en": [
-      "The preview stays animated during video export.",
-      "Interactive tutorial with highlighted controls and an option to finish early.",
-      "Text scales with its shape; effect and setting names are clearer."
+      "Fixed visual effects in exported videos so they respond to the music again.",
+      "Animated preview during export is preserved."
     ],
     "it": [
-      "L’anteprima resta animata durante l’esportazione del video.",
-      "Guida interattiva con comandi evidenziati e possibilità di terminare in anticipo.",
-      "Il testo si ridimensiona con la forma; nomi di effetti e impostazioni più chiari."
+      "Corretta l’animazione degli effetti nei video esportati: reagiscono di nuovo alla musica.",
+      "L’anteprima animata durante l’esportazione è stata mantenuta."
     ],
     "pl": [
-      "Podgląd pozostaje animowany podczas eksportu wideo.",
-      "Interaktywny samouczek z podświetlonymi elementami i możliwością wcześniejszego zakończenia.",
-      "Tekst skaluje się wraz z kształtem; nazwy efektów i ustawień są czytelniejsze."
+      "Naprawiono animację efektów w eksportowanym wideo: efekty ponownie reagują na muzykę.",
+      "Zachowano animowany podgląd podczas eksportu."
     ],
     "fr": [
-      "L’aperçu reste animé pendant l’exportation de la vidéo.",
-      "Tutoriel interactif avec commandes mises en évidence et possibilité de quitter plus tôt.",
-      "Le texte évolue avec la forme ; les noms des effets et réglages sont plus clairs."
+      "Correction de l’animation des effets dans les vidéos exportées : ils réagissent de nouveau à la musique.",
+      "L’aperçu animé pendant l’exportation est conservé."
     ],
     "zh": [
-      "导出视频时预览动画继续播放。",
-      "交互式教程会突出显示控件，并可提前结束。",
-      "文字随形状缩放，效果和设置的名称更清晰。"
+      "修复导出视频中的特效动画，使特效重新随音乐变化。",
+      "保留导出期间的动态预览。"
     ],
     "ko": [
-      "동영상 내보내기 중에도 미리보기 애니메이션이 유지됩니다.",
-      "컨트롤을 강조하고 중간에 종료할 수 있는 대화형 사용 안내를 추가했습니다.",
-      "텍스트가 도형과 함께 조절되며 효과와 설정 이름이 더 명확해졌습니다."
+      "내보낸 동영상의 효과가 음악에 다시 반응하도록 애니메이션을 수정했습니다.",
+      "내보내기 중 미리보기 애니메이션은 유지됩니다."
     ],
     "ja": [
-      "動画の書き出し中もプレビューのアニメーションが続きます。",
-      "操作項目を強調表示し、途中で終了できる対話型チュートリアルを追加しました。",
-      "文字が図形とともに拡大縮小し、効果や設定の名前が分かりやすくなりました。"
+      "書き出した動画のエフェクトが音楽に再び反応するよう修正しました。",
+      "書き出し中のプレビューアニメーションは維持されます。"
     ],
     "hi": [
-      "वीडियो एक्सपोर्ट के दौरान प्रीव्यू का एनिमेशन चलता रहता है।",
-      "कंट्रोल हाइलाइट करने और बीच में समाप्त करने की सुविधा वाला इंटरैक्टिव ट्यूटोरियल।",
-      "टेक्स्ट आकार के साथ स्केल होता है; इफ़ेक्ट और सेटिंग के नाम अधिक स्पष्ट हैं।"
+      "एक्सपोर्ट किए गए वीडियो में इफ़ेक्ट का एनिमेशन ठीक किया गया है; अब वे फिर से संगीत पर प्रतिक्रिया देते हैं।",
+      "एक्सपोर्ट के दौरान एनिमेटेड प्रीव्यू बरकरार है।"
     ],
     "pt": [
-      "A pré-visualização continua animada durante a exportação do vídeo.",
-      "Tutorial interativo com controlos destacados e possibilidade de terminar mais cedo.",
-      "O texto acompanha a escala da forma; os nomes dos efeitos e das definições são mais claros."
+      "Corrigida a animação dos efeitos nos vídeos exportados, que voltam a reagir à música.",
+      "Mantida a pré-visualização animada durante a exportação."
     ]
   }
 }
