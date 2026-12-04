@@ -1,49 +1,69 @@
 {
-  "versionCode": 29,
-  "versionName": "2.4.2",
-  "sizeBytes": 460479,
+  "versionCode": 31,
+  "versionName": "2.5.0",
+  "sizeBytes": 468738,
   "ageRating": "0+",
-  "sha256": "914fa3f22e3fc432f8dc7cbd85091e5e1dd60a629351b064714093aa9f6bc689",
+  "sha256": "4952fb074ee3c531e6bc975ac5e0ae543559e110a1a568fae5e65f60960c0ff3",
   "notes": {
     "ru": [
-      "Исправлено движение визуальных эффектов в экспортируемом видео: эффекты снова реагируют на музыку.",
-      "Анимация предпросмотра во время экспорта сохранена."
+      "Добавлены 7 встроенных фонов, включая 6 живых сцен без надписей.",
+      "Свои изображения: JPG, PNG и WebP, подгонка, размытие и затемнение.",
+      "Оптимизированы анализ звука и галерея эффектов без изменения параметров качества экспорта.",
+      "Обновлено оформление поиска эффектов."
     ],
     "en": [
-      "Fixed visual effects in exported videos so they respond to the music again.",
-      "Animated preview during export is preserved."
+      "7 built-in backgrounds, including 6 live scenes without text.",
+      "Custom JPG, PNG and WebP backgrounds with fit, blur and dimming.",
+      "Optimized audio analysis and effect gallery without changing export quality settings.",
+      "Redesigned effect search."
     ],
     "it": [
-      "Corretta l’animazione degli effetti nei video esportati: reagiscono di nuovo alla musica.",
-      "L’anteprima animata durante l’esportazione è stata mantenuta."
+      "7 sfondi integrati, di cui 6 animati senza testo.",
+      "Sfondi JPG, PNG e WebP personalizzati con adattamento, sfocatura e oscuramento.",
+      "Analisi audio e galleria effetti ottimizzate senza modificare la qualità di esportazione.",
+      "Ricerca effetti rinnovata."
     ],
     "pl": [
-      "Naprawiono animację efektów w eksportowanym wideo: efekty ponownie reagują na muzykę.",
-      "Zachowano animowany podgląd podczas eksportu."
+      "7 wbudowanych teł, w tym 6 animowanych scen bez napisów.",
+      "Własne tła JPG, PNG i WebP z dopasowaniem, rozmyciem i przyciemnieniem.",
+      "Zoptymalizowano analizę dźwięku i galerię efektów bez zmiany ustawień jakości eksportu.",
+      "Odświeżono wyszukiwanie efektów."
     ],
     "fr": [
-      "Correction de l’animation des effets dans les vidéos exportées : ils réagissent de nouveau à la musique.",
-      "L’aperçu animé pendant l’exportation est conservé."
+      "7 arrière-plans intégrés, dont 6 scènes animées sans texte.",
+      "Images JPG, PNG et WebP personnalisées avec ajustement, flou et assombrissement.",
+      "Analyse audio et galerie d’effets optimisées sans modifier les réglages de qualité d’export.",
+      "Recherche d’effets repensée."
     ],
     "zh": [
-      "修复导出视频中的特效动画，使特效重新随音乐变化。",
-      "保留导出期间的动态预览。"
+      "新增7种内置背景，其中6种为无文字动态场景。",
+      "支持自定义JPG、PNG和WebP背景，可调整适配、模糊和亮度。",
+      "优化音频分析和特效库，不改变导出质量设置。",
+      "重新设计特效搜索。"
     ],
     "ko": [
-      "내보낸 동영상의 효과가 음악에 다시 반응하도록 애니메이션을 수정했습니다.",
-      "내보내기 중 미리보기 애니메이션은 유지됩니다."
+      "텍스트 없는 6개 움직이는 장면을 포함한 7개 기본 배경.",
+      "JPG, PNG, WebP 사용자 배경 및 맞춤, 흐림, 어둡기 조절.",
+      "내보내기 품질 설정을 유지하면서 오디오 분석과 효과 목록 최적화.",
+      "효과 검색 디자인 개선."
     ],
     "ja": [
-      "書き出した動画のエフェクトが音楽に再び反応するよう修正しました。",
-      "書き出し中のプレビューアニメーションは維持されます。"
+      "文字のない6種類のアニメーションを含む7種類の背景。",
+      "JPG、PNG、WebPのカスタム背景と表示調整、ぼかし、暗さ設定。",
+      "書き出し品質設定を変えず音声解析とエフェクト一覧を最適化。",
+      "エフェクト検索のデザインを更新。"
     ],
     "hi": [
-      "एक्सपोर्ट किए गए वीडियो में इफ़ेक्ट का एनिमेशन ठीक किया गया है; अब वे फिर से संगीत पर प्रतिक्रिया देते हैं।",
-      "एक्सपोर्ट के दौरान एनिमेटेड प्रीव्यू बरकरार है।"
+      "7 बिल्ट-इन पृष्ठभूमियाँ, जिनमें बिना टेक्स्ट के 6 एनिमेटेड दृश्य हैं।",
+      "JPG, PNG और WebP कस्टम पृष्ठभूमि, फिट, ब्लर और डिमिंग के साथ।",
+      "एक्सपोर्ट गुणवत्ता सेटिंग बदले बिना ऑडियो विश्लेषण और इफ़ेक्ट गैलरी का अनुकूलन।",
+      "इफ़ेक्ट खोज का नया डिज़ाइन।"
     ],
     "pt": [
-      "Corrigida a animação dos efeitos nos vídeos exportados, que voltam a reagir à música.",
-      "Mantida a pré-visualização animada durante a exportação."
+      "7 fundos integrados, incluindo 6 cenas animadas sem texto.",
+      "Fundos JPG, PNG e WebP personalizados com ajuste, desfoque e escurecimento.",
+      "Análise de áudio e galeria de efeitos otimizadas sem alterar as definições de qualidade de exportação.",
+      "Pesquisa de efeitos redesenhada."
     ]
   }
 }
